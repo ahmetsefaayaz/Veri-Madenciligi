@@ -1,0 +1,65 @@
+/* Deprem Örüntü Madenciliği — Sade arayüz stilleri */
+[data-testid="stMainBlockContainer"] {
+  padding-top: 2.4rem;
+  max-width: 1400px;
+}
+
+[data-testid="stSidebar"] {
+  border-right: 1px solid #e2e6ee;
+}
+
+[data-testid="stMetric"] {
+  background: #ffffff;
+  border: 1px solid #e3e7ef;
+  border-radius: 14px;
+  padding: 14px 16px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+[data-testid="stExpander"] details {
+  background: #ffffff;
+  border: 1px solid #e3e7ef;
+  border-radius: 12px;
+}
+
+.dz-eyebrow {
+  color: #0b7f8c;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 4px;
+}
+
+.dz-title {
+  font-size: 2.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.18;
+  color: #191b22;
+  margin: 0 0 10px;
+}
+
+.dz-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 10px;
+}
+
+.dz-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid #dfe3ec;
+  color: #555e6d;
+  font-size: 0.78rem;
+}
+
+.dz-chip b {
+  color: #191b22;
+  font-weight: 600;
+}

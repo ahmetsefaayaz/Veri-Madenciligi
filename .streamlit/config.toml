@@ -1,0 +1,13 @@
+# Sade ve sunum/projeksiyon uyumlu açık tema ayarları
+[theme]
+base = "light"
+primaryColor = "#0e9fae"
+backgroundColor = "#f4f6f9"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#191b22"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
